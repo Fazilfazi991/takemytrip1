@@ -2,307 +2,306 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Book Abu Dhabi Sheikh Zayed Grand Mosque Tour from Dubai. Visit the UAE capital and its iconic mosque.">
-    <title>Abu Dhabi Grand Mosque Tour - Take My Trip Tourism</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Book Abu Dhabi Sheikh Zayed Grand Mosque Tour from Dubai. Visit the UAE capital and its iconic mosque.">
+  <title>Abu Dhabi Grand Mosque Tour - Take My Trip Tourism</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/design-refresh.css">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/design-refresh.css">
 
-    <link rel="stylesheet" href="css/lightbox.css">
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+  <link rel="stylesheet" href="css/lightbox.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
 
-    <style>
-        .package-hero {
-            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('images/grand-mosque.avif');
-            background-size: cover;
-            background-position: center;
-            height: 60vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: white;
-            margin-top: 80px;
-        }
+  <style>
+    .package-hero {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('images/grand-mosque.avif');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      margin-top: 80px;
+    }
 
-        .package-details-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            gap: 2rem;
-            margin-top: -3rem;
-            /* Overlap hero */
-            position: relative;
-            z-index: 10;
-            padding-bottom: 4rem;
-        }
+    .package-details-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 2rem;
+      margin-top: -3rem;
+      /* Overlap hero */
+      position: relative;
+      z-index: 10;
+      padding-bottom: 4rem;
+    }
 
-        .main-content {
-            background: white;
-            padding: 2rem;
-            border-radius: var(--radius-lg);
-            box-shadow: var(--shadow-md);
-        }
+    .main-content {
+      background: white;
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
 
-        .booking-sidebar {
-            background: white;
-            padding: 2rem;
-            border-radius: var(--radius-lg);
-            box-shadow: var(--shadow-lg);
-            height: fit-content;
-            position: sticky;
-            top: 100px;
-            border: 1px solid var(--color-primary-light);
-        }
+    .booking-sidebar {
+      background: white;
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      height: fit-content;
+      position: sticky;
+      top: 100px;
+      border: 1px solid var(--color-primary-light);
+    }
 
-        .highlight-list {
-            list-style: none;
-            padding: 0;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1rem;
-            margin: 1.5rem 0;
-        }
+    .highlight-list {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
 
-        .highlight-list li {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
+    .highlight-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
 
-        .highlight-list li::before {
-            content: '✓';
-            color: var(--color-primary);
-            font-weight: bold;
-        }
+    .highlight-list li::before {
+      content: '✓';
+      color: var(--color-primary);
+      font-weight: bold;
+    }
 
-        @media (max-width: 768px) {
-            .package-details-grid {
-                grid-template-columns: 1fr;
-                margin-top: 2rem;
-            }
+    @media (max-width: 768px) {
+      .package-details-grid {
+        grid-template-columns: 1fr;
+        margin-top: 2rem;
+      }
 
-            .booking-sidebar {
-                position: static;
-            }
-        }
-    </style>
+      .booking-sidebar {
+        position: static;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-    <!-- HEADER / NAVIGATION -->
-    <header class="header solid">
-        <nav class="nav container">
-            <a href="index.html" class="logo">
-                <img src="images/logo-transparent.png" alt="Take My Trip Tourism" class="logo-img">
-            </a>
+  <!-- HEADER / NAVIGATION -->
+  <header class="header solid">
+    <nav class="nav container">
+      <a href="index.html" class="logo">
+        <img src="images/logo-transparent.png" alt="Take My Trip Tourism" class="logo-img">
+      </a>
 
-            <ul class="nav-menu">
-                <li><a href="index.html" class="nav-link">Home</a></li>
-                <li><a href="packages.html" class="nav-link active">Packages</a></li>
-                <li><a href="blog.html" class="nav-link">Blog</a></li>
-                <li><a href="contact.html" class="nav-link">Contact</a></li>
-                <li><a href="#" class="btn btn-primary btn-whatsapp" data-whatsapp
-                        style="display: flex; align-items: center; gap: 8px;">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-                        </svg>
-                        Chat with Us
-                    </a></li>
-            </ul>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="packages.html" class="nav-link active">Packages</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="#" class="btn btn-primary btn-whatsapp" data-whatsapp
+            style="display: flex; align-items: center; gap: 8px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            Chat with Us
+          </a></li>
+      </ul>
 
-            <button class="menu-toggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </nav>
-    </header>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
 
-    <!-- HERO SECTION -->
-    <section class="package-hero">
-        <div class="container animate-fadeInUp">
-            <h1 style="font-size: 3rem; margin-bottom: 0.5rem; color: #fff;">DAYCATION - ABU DHABI City Tour</h1>
-            <p style="font-size: 1.25rem; font-weight: 500;">The Capital City of UAE</p>
-        </div>
-    </section>
-
-    <!-- CONTENT GRID -->
-    <div class="container">
-        <div class="package-details-grid">
-
-            <!-- LEFT COLUMN: DETAILS -->
-            <div class="main-content">
-                <h2>Overview</h2>
-                <p>A day trip from Dubai to Abu Dhabi - the Modern, Cosmopolitan, High-rise UAE Capital City is a GO-GO,
-                    to encounter, dwell and experience some of the top attractions this magnificent city has to offer!
-                </p>
-                <p>Be picked up from your hotel in Dubai and hop along in our comfortable SUV to drive to the Capital
-                    City of UAE - the city famous for its cultural richness and historical significance. On the way, our
-                    guide will feed you with interesting information about the UAE and the places you will be visiting
-                    in the upcoming 8 hours!!</p>
-
-                <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">Tour Itinerary</h3>
-                <div class="itinerary-stops" style="display: flex; flex-direction: column; gap: 1.5rem;">
-                    <div>
-                        <strong>📍 Sheikh Zayed Grand Mosque</strong>
-                        <p>The first stop will be at the Architectural Beauty - The Sheikh Zayed Grand Mosque. Admire
-                            the stunning architecture of the mosque, which is the largest in the UAE. You can join a
-                            free guided mosque tour that starts every hour, lasting for half an hour. You can then
-                            explore the mosque and click photos at your own pace.</p>
-                    </div>
-                    <div>
-                        <strong>📍 Emirates Palace Mandarin Oriental</strong>
-                        <p>The next stop will be at the Emirates Palace Mandarin Oriental - which is yet another piece
-                            of Architectural Marvel, located on the shores of the Arabian Gulf, overlooking its own
-                            private natural bay and is said to be the epitome of luxury, showcasing Arabian hospitality
-                            at its finest. Get set and start exploring the stunning architecture and Arabian inspired
-                            décor.</p>
-                    </div>
-                    <div>
-                        <strong>📍 Dates Market</strong>
-                        <p>We then move on to the largest Dates Market (in AUH) - which is an adventure for your taste
-                            buds with the innumerable types of dates available out there. It’s like stepping into a
-                            world where every bite tells a story of tradition and taste.</p>
-                    </div>
-                    <div>
-                        <strong>📍 Heritage Village</strong>
-                        <p>Moving ahead we stop next at the Heritage Village - A timeless oasis in a post-modern city
-                            with an ever-growing skyline, the traditional buildings and landscape here provide an
-                            immersive experience that recalls the region’s heritage and desert lifestyle. Adding to it
-                            is a small souk that showcases handicrafts like handmade soaps, as well as local spices,
-                            traditional attire, and kitschy souvenirs.</p>
-                    </div>
-                    <div>
-                        <strong>📍 Etihad Towers</strong>
-                        <p>Next stop will be at the Etihad Towers - The scope, magnitude and uniqueness are
-                            breathtaking. Changing the Abu Dhabi skyline forever, the towers offer the most amazing
-                            vantage points – with sweeping panoramic views over the vibrant city and Arabian Sea. A must
-                            stop for Photo shoots!</p>
-                    </div>
-                    <div>
-                        <strong>📍 Ferrari World (Photo Stop)</strong>
-                        <p>Further down, we cruise to Ferrari World - the world's first Ferrari-branded theme park and
-                            home to the world's fastest roller coaster and which is more than just an amusement park.
-                            It's a haven for adrenaline junkies and automobile enthusiasts alike. Please note, our stop
-                            will be only for photo shoots.</p>
-                    </div>
-                    <div>
-                        <strong>📍 Yas Mall</strong>
-                        <p>Going further, we then stop at Yas Mall - the largest mall in Abu Dhabi offering an
-                            incredible shopping, dining and entertainment experience for residents and tourists alike,
-                            all under one roof.</p>
-                    </div>
-                    <div>
-                        <strong>📍 Louvre Abu Dhabi (Pass By)</strong>
-                        <p>On our way back to Dubai, we pass by The Louvre Abu Dhabi Museum which is a sister museum to
-                            the original Louvre in Paris.</p>
-                    </div>
-                    <div>
-                        <strong>📍 Abrahamic Family House (Pass By)</strong>
-                        <p>We wrap up our Abu Dhabi tour by finally passing by the Abrahamic Family House - which
-                            encompasses three separate houses of worship.</p>
-                    </div>
-                </div>
-
-                <div
-                    style="margin-top: 2rem; background: #F7FAFC; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--color-primary);">
-                    <p style="font-weight: bold; margin-bottom: 0.5rem; color: var(--color-primary);">✨ ABU DHABI CITY
-                        TOUR AT ITS BEST!</p>
-                    <p style="margin-bottom: 0;">Receive exceptional service, in-depth insights, and impeccable
-                        hospitality.</p>
-                </div>
-
-                <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">Key Highlights</h3>
-                <ul class="highlight-list">
-                    <li>Sheikh Zayed Grand Mosque</li>
-                    <li>Emirates Palace</li>
-                    <li>Dates Market</li>
-                    <li>Heritage Village</li>
-                    <li>Etihad Towers</li>
-                    <li>Ferrari World (Photo Stop)</li>
-                    <li>Yas Mall</li>
-                    <li>Louvre Museum (Pass by)</li>
-                    <li>Abrahamic Family House (Pass by)</li>
-                </ul>
-
-                <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">What's Included?</h3>
-                <p>✅ Pickup & Drop off from your hotel in Dubai</p>
-                <p>✅ Professional Guided Tour</p>
-                <p>✅ Entry to Sheikh Zayed Grand Mosque</p>
-                <p>✅ Drinking Water</p>
-                <p>❌ <em>Lunch not included (Stop available)</em></p>
-
-                <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">Important Information</h3>
-                <p>🕒 <strong>Duration:</strong> 8 - 9 Hours</p>
-                <p>👗 <strong>Dress Code:</strong> Reliable modest clothing is mandatory for the Mosque visit. Women
-                    must cover hair, arms, and legs. Men must wear long pants.</p>
-            </div>
-
-            <!-- RIGHT COLUMN: BOOKING -->
-            <div class="booking-sidebar">
-                <h3 style="text-align: center; margin-bottom: 0.5rem;">Book Daycation Tour</h3>
-                <p style="text-align: center; color: var(--color-text-light);">Complete Capital Experience</p>
-
-                <div style="text-align: center; margin: 1.5rem 0;">
-                    <span style="font-size: 1.8rem; font-weight: 800; color: var(--color-primary);">AED 150</span>
-                    <span style="color: var(--color-text-light); font-size: 0.9rem;">/ per person</span>
-                </div>
-
-                <a href="#" class="btn btn-primary" data-whatsapp data-tour-name="ABU DHABI City Tour"
-                    style="width: 100%; text-align: center; display: block; margin-bottom: 1rem;">
-                    Book via WhatsApp
-                </a>
-
-                <a href="tel:+971564083282" class="btn btn-outline"
-                    style="width: 100%; text-align: center; display: block;">
-                    Call Now
-                </a>
-            </div>
-
-        </div>
+  <!-- HERO SECTION -->
+  <section class="package-hero">
+    <div class="container animate-fadeInUp">
+      <h1 style="font-size: 3rem; margin-bottom: 0.5rem; color: #fff;">Take My Trip DAYCATION - ABU DHABI City Tour</h1>
+      <p style="font-size: 1.25rem; font-weight: 500;">The Capital City of UAE</p>
     </div>
+  </section>
 
-    <!-- GALLERY SECTION -->
-    <section class="section" style="padding-top: 0;">
-        <div class="container">
-            <h2 style="text-align: center; margin-bottom: 2rem;">Tour Gallery</h2>
-            <div class="grid grid-3">
-                <img src="images/grand-mosque.avif" alt="Sheikh Zayed Mosque" class="lightbox-trigger"
-                    style="border-radius: var(--radius-md); height: 250px; object-fit: cover; width: 100%;">
-                <img src="images/city-lights.avif" alt="Corniche" class="lightbox-trigger"
-                    style="border-radius: var(--radius-md); height: 250px; object-fit: cover; width: 100%;">
-                <img src="images/theme-park.avif" alt="Ferrari World" class="lightbox-trigger"
-                    style="border-radius: var(--radius-md); height: 250px; object-fit: cover; width: 100%;">
-            </div>
+  <!-- CONTENT GRID -->
+  <div class="container">
+    <div class="package-details-grid">
+
+      <!-- LEFT COLUMN: DETAILS -->
+      <div class="main-content">
+        <h2>Overview</h2>
+        <p>A day trip from Dubai to Abu Dhabi - the Modern, Cosmopolitan, High-rise UAE Capital City is a GO-GO,
+          to encounter, dwell and experience some of the top attractions this magnificent city has to offer!
+        </p>
+        <p>Be picked up from your hotel in Dubai and hop along in our comfortable SUV to drive to the Capital
+          City of UAE - the city famous for its cultural richness and historical significance. On the way, our
+          guide will feed you with interesting information about the UAE and the places you will be visiting
+          in the upcoming 8 hours!!</p>
+
+        <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">Tour Itinerary</h3>
+        <div class="itinerary-stops" style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <div>
+            <strong>📍 Sheikh Zayed Grand Mosque</strong>
+            <p>The first stop will be at the Architectural Beauty - The Sheikh Zayed Grand Mosque. Admire
+              the stunning architecture of the mosque, which is the largest in the UAE. You can join a
+              free guided mosque tour that starts every hour, lasting for half an hour. You can then
+              explore the mosque and click photos at your own pace.</p>
+          </div>
+          <div>
+            <strong>📍 Emirates Palace Mandarin Oriental</strong>
+            <p>The next stop will be at the Emirates Palace Mandarin Oriental - which is yet another piece
+              of Architectural Marvel, located on the shores of the Arabian Gulf, overlooking its own
+              private natural bay and is said to be the epitome of luxury, showcasing Arabian hospitality
+              at its finest. Get set and start exploring the stunning architecture and Arabian inspired
+              décor.</p>
+          </div>
+          <div>
+            <strong>📍 Dates Market</strong>
+            <p>We then move on to the largest Dates Market (in AUH) - which is an adventure for your taste
+              buds with the innumerable types of dates available out there. It’s like stepping into a
+              world where every bite tells a story of tradition and taste.</p>
+          </div>
+          <div>
+            <strong>📍 Heritage Village</strong>
+            <p>Moving ahead we stop next at the Heritage Village - A timeless oasis in a post-modern city
+              with an ever-growing skyline, the traditional buildings and landscape here provide an
+              immersive experience that recalls the region’s heritage and desert lifestyle. Adding to it
+              is a small souk that showcases handicrafts like handmade soaps, as well as local spices,
+              traditional attire, and kitschy souvenirs.</p>
+          </div>
+          <div>
+            <strong>📍 Etihad Towers</strong>
+            <p>Next stop will be at the Etihad Towers - The scope, magnitude and uniqueness are
+              breathtaking. Changing the Abu Dhabi skyline forever, the towers offer the most amazing
+              vantage points – with sweeping panoramic views over the vibrant city and Arabian Sea. A must
+              stop for Photo shoots!</p>
+          </div>
+          <div>
+            <strong>📍 Ferrari World (Photo Stop)</strong>
+            <p>Further down, we cruise to Ferrari World - the world's first Ferrari-branded theme park and
+              home to the world's fastest roller coaster and which is more than just an amusement park.
+              It's a haven for adrenaline junkies and automobile enthusiasts alike. Please note, our stop
+              will be only for photo shoots.</p>
+          </div>
+          <div>
+            <strong>📍 Yas Mall</strong>
+            <p>Going further, we then stop at Yas Mall - the largest mall in Abu Dhabi offering an
+              incredible shopping, dining and entertainment experience for residents and tourists alike,
+              all under one roof.</p>
+          </div>
+          <div>
+            <strong>📍 Louvre Abu Dhabi (Pass By)</strong>
+            <p>On our way back to Dubai, we pass by The Louvre Abu Dhabi Museum which is a sister museum to
+              the original Louvre in Paris.</p>
+          </div>
+          <div>
+            <strong>📍 Abrahamic Family House (Pass By)</strong>
+            <p>We wrap up our Abu Dhabi tour by finally passing by the Abrahamic Family House - which
+              encompasses three separate houses of worship.</p>
+          </div>
         </div>
-    </section>
 
-    <!-- CTA SECTION -->
-    <section class="section" style="background: var(--color-background-light); text-align: center;">
-        <div class="container">
-            <h2>Combine with Ferrari World?</h2>
-            <p style="font-size: 1.125rem; margin-bottom: 2rem;">Ask us about our combo package including theme park
-                tickets.</p>
-            <a href="contact.html" class="btn btn-primary btn-lift">Inquire Now</a>
+        <div
+          style="margin-top: 2rem; background: #F7FAFC; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--color-primary);">
+          <p style="font-weight: bold; margin-bottom: 0.5rem; color: var(--color-primary);">✨ ABU DHABI CITY
+            TOUR AT ITS BEST!</p>
+          <p style="margin-bottom: 0;">Receive exceptional service, in-depth insights, and impeccable
+            hospitality.</p>
         </div>
-    </section>
 
-    <!-- FOOTER -->
-    <footer class="footer">
+        <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">Key Highlights</h3>
+        <ul class="highlight-list">
+          <li>Sheikh Zayed Grand Mosque</li>
+          <li>Emirates Palace</li>
+          <li>Dates Market</li>
+          <li>Heritage Village</li>
+          <li>Etihad Towers</li>
+          <li>Ferrari World (Photo Stop)</li>
+          <li>Yas Mall</li>
+          <li>Louvre Museum (Pass by)</li>
+          <li>Abrahamic Family House (Pass by)</li>
+        </ul>
+
+        <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">What's Included?</h3>
+        <p>✅ Pickup & Drop off from your hotel in Dubai</p>
+        <p>✅ Professional Guided Tour</p>
+        <p>✅ Entry to Sheikh Zayed Grand Mosque</p>
+        <p>✅ Drinking Water</p>
+        <p>❌ <em>Lunch not included (Stop available)</em></p>
+
+        <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">Important Information</h3>
+        <p>🕒 <strong>Duration:</strong> 8 - 9 Hours</p>
+        <p>👗 <strong>Dress Code:</strong> Reliable modest clothing is mandatory for the Mosque visit. Women
+          must cover hair, arms, and legs. Men must wear long pants.</p>
+      </div>
+
+      <!-- RIGHT COLUMN: BOOKING -->
+      <div class="booking-sidebar">
+        <h3 style="text-align: center; margin-bottom: 0.5rem;">Book Daycation Tour</h3>
+        <p style="text-align: center; color: var(--color-text-light);">Complete Capital Experience</p>
+
+        <div style="text-align: center; margin: 1.5rem 0;">
+          <span style="font-size: 1.8rem; font-weight: 800; color: var(--color-primary);">AED 150</span>
+          <span style="color: var(--color-text-light); font-size: 0.9rem;">/ per person</span>
+        </div>
+
+        <a href="#" class="btn btn-primary" data-whatsapp data-tour-name="ABU DHABI City Tour"
+          style="width: 100%; text-align: center; display: block; margin-bottom: 1rem;">
+          Book via WhatsApp
+        </a>
+
+        <a href="tel:+971564083282" class="btn btn-outline" style="width: 100%; text-align: center; display: block;">
+          Call Now
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- GALLERY SECTION -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 2rem;">Tour Gallery</h2>
+      <div class="grid grid-3">
+        <img src="images/grand-mosque.avif" alt="Sheikh Zayed Mosque" class="lightbox-trigger"
+          style="border-radius: var(--radius-md); height: 250px; object-fit: cover; width: 100%;">
+        <img src="images/city-lights.avif" alt="Corniche" class="lightbox-trigger"
+          style="border-radius: var(--radius-md); height: 250px; object-fit: cover; width: 100%;">
+        <img src="images/theme-park.avif" alt="Ferrari World" class="lightbox-trigger"
+          style="border-radius: var(--radius-md); height: 250px; object-fit: cover; width: 100%;">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="section" style="background: var(--color-background-light); text-align: center;">
+    <div class="container">
+      <h2>Combine with Ferrari World?</h2>
+      <p style="font-size: 1.125rem; margin-bottom: 2rem;">Ask us about our combo package including theme park
+        tickets.</p>
+      <a href="contact.html" class="btn btn-primary btn-lift">Inquire Now</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
     <div class="container">
       <div class="footer-top">
         <div class="footer-grid">
@@ -424,15 +423,15 @@
     </div>
   </footer>
 
-    <!-- MOBILE STICKY BAR -->
-    <div class="mobile-sticky-bar">
-        <button class="btn btn-whatsapp" data-whatsapp>
-            Chat with Expert
-        </button>
-    </div>
+  <!-- MOBILE STICKY BAR -->
+  <div class="mobile-sticky-bar">
+    <button class="btn btn-whatsapp" data-whatsapp>
+      Chat with Expert
+    </button>
+  </div>
 
-    <!-- Scripts -->
-    <script src="js/main.js"></script>
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
 </body>
 
 </html>

@@ -2,242 +2,242 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Book Premium Evening Desert Safari & BBQ Dinner in Dubai. Thrilling dune bashing, camel rides, and 5-star buffet.">
-    <title>Premium Evening Desert Safari - Take My Trip Tourism</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Book Premium Evening Desert Safari & BBQ Dinner in Dubai. Thrilling dune bashing, camel rides, and 5-star buffet.">
+  <title>Premium Evening Desert Safari - Take My Trip Tourism</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/design-refresh.css">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/design-refresh.css">
 
-    <link rel="stylesheet" href="css/lightbox.css">
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+  <link rel="stylesheet" href="css/lightbox.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
 
-    <style>
-        .package-hero {
-            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/desert-safari.avif');
-            background-size: cover;
-            background-position: center;
-            height: 60vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: white;
-            margin-top: 80px;
-        }
+  <style>
+    .package-hero {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/desert-safari.avif');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      margin-top: 80px;
+    }
 
-        .package-details-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            gap: 2rem;
-            margin-top: -3rem;
-            /* Overlap hero */
-            position: relative;
-            z-index: 10;
-            padding-bottom: 4rem;
-        }
+    .package-details-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 2rem;
+      margin-top: -3rem;
+      /* Overlap hero */
+      position: relative;
+      z-index: 10;
+      padding-bottom: 4rem;
+    }
 
-        .main-content {
-            background: white;
-            padding: 2rem;
-            border-radius: var(--radius-lg);
-            box-shadow: var(--shadow-md);
-        }
+    .main-content {
+      background: white;
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
 
-        .booking-sidebar {
-            background: white;
-            padding: 2rem;
-            border-radius: var(--radius-lg);
-            box-shadow: var(--shadow-lg);
-            height: fit-content;
-            position: sticky;
-            top: 100px;
-            border: 1px solid var(--color-primary-light);
-        }
+    .booking-sidebar {
+      background: white;
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      height: fit-content;
+      position: sticky;
+      top: 100px;
+      border: 1px solid var(--color-primary-light);
+    }
 
-        .highlight-list {
-            list-style: none;
-            padding: 0;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1rem;
-            margin: 1.5rem 0;
-        }
+    .highlight-list {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
 
-        .highlight-list li {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
+    .highlight-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
 
-        .highlight-list li::before {
-            content: '✓';
-            color: var(--color-primary);
-            font-weight: bold;
-        }
+    .highlight-list li::before {
+      content: '✓';
+      color: var(--color-primary);
+      font-weight: bold;
+    }
 
-        @media (max-width: 768px) {
-            .package-details-grid {
-                grid-template-columns: 1fr;
-                margin-top: 2rem;
-            }
+    @media (max-width: 768px) {
+      .package-details-grid {
+        grid-template-columns: 1fr;
+        margin-top: 2rem;
+      }
 
-            .booking-sidebar {
-                position: static;
-            }
-        }
-    </style>
+      .booking-sidebar {
+        position: static;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-    <!-- HEADER / NAVIGATION -->
-    <header class="header solid">
-        <nav class="nav container">
-            <a href="index.html" class="logo">
-                <img src="images/logo-transparent.png" alt="Take My Trip Tourism" class="logo-img">
-            </a>
+  <!-- HEADER / NAVIGATION -->
+  <header class="header solid">
+    <nav class="nav container">
+      <a href="index.html" class="logo">
+        <img src="images/logo-transparent.png" alt="Take My Trip Tourism" class="logo-img">
+      </a>
 
-            <ul class="nav-menu">
-                <li><a href="index.html" class="nav-link">Home</a></li>
-                <li><a href="packages.html" class="nav-link active">Packages</a></li>
-                <li><a href="blog.html" class="nav-link">Blog</a></li>
-                <li><a href="contact.html" class="nav-link">Contact</a></li>
-                <li><a href="#" class="btn btn-primary btn-whatsapp" data-whatsapp
-                        style="display: flex; align-items: center; gap: 8px;">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-                        </svg>
-                        Chat with Us
-                    </a></li>
-            </ul>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="packages.html" class="nav-link active">Packages</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="#" class="btn btn-primary btn-whatsapp" data-whatsapp
+            style="display: flex; align-items: center; gap: 8px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            Chat with Us
+          </a></li>
+      </ul>
 
-            <button class="menu-toggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </nav>
-    </header>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
 
-    <!-- HERO SECTION -->
-    <section class="package-hero">
-        <div class="container animate-fadeInUp">
-            <h1 style="font-size: 3rem; margin-bottom: 0.5rem; color: #FFC629;">Premium Evening Desert Safari</h1>
-            <p style="font-size: 1.25rem; font-weight: 500;">The Ultimate Arabian Adventure</p>
-        </div>
-    </section>
-
-    <!-- CONTENT GRID -->
-    <div class="container">
-        <div class="package-details-grid">
-
-            <!-- LEFT COLUMN: DETAILS -->
-            <div class="main-content">
-                <h2>Overview</h2>
-                <p>Experience the magic of the Arabian desert with our Premium Evening Desert Safari. This 5-6 hour
-                    adventure combines thrill, culture, and cuisine. Start with an adrenaline-pumping dune bashing
-                    session in a 4x4 Land Cruiser, followed by a mesmerizing sunset photo stop. At our traditional
-                    Bedouin camp, enjoy camel riding, henna painting, and live entertainment including Tanoura and Belly
-                    dancing. The evening concludes with a lavish 5-star international BBQ buffet dinner under the
-                    starlit sky.</p>
-
-                <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">Tour Highlights</h3>
-                <ul class="highlight-list">
-                    <li>Red Dune Bashing (30-45 mins)</li>
-                    <li>Sunset Photo Stop</li>
-                    <li>Camel Riding & Sandboarding</li>
-                    <li>Live Entertainment Shows</li>
-                    <li>Henna Painting</li>
-                    <li>Unlimited Soft Drinks</li>
-                    <li>BBQ Buffet Dinner (Veg/Non-Veg)</li>
-                    <li>Pick up & Drop off included</li>
-                </ul>
-
-                <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">What's Included?</h3>
-                <p>✅ 4x4 Pickup & Drop off from anywhere in Dubai/Sharjah</p>
-                <p>✅ 30-40 Minutes Dune Bashing</p>
-                <p>✅ Sand Boarding & Camel Ride</p>
-                <p>✅ Welcome Drinks (Coffee/Tea/Dates)</p>
-                <p>✅ Live Entertainment (Belly Dance, Fire Show, Tanoura)</p>
-                <p>✅ International Buffet Dinner with BBQ</p>
-
-                <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">Important Information</h3>
-                <p>🕒 <strong>Pickup Time:</strong> 2:30 PM - 3:00 PM</p>
-                <p>🕒 <strong>Drop off Time:</strong> 9:00 PM - 9:30 PM</p>
-                <p>👶 Free for children under 3 years</p>
-                <p>❌ Not suitable for pregnant women</p>
-            </div>
-
-            <!-- RIGHT COLUMN: BOOKING -->
-            <div class="booking-sidebar">
-                <h3 style="text-align: center; margin-bottom: 0.5rem;">Book This Tour</h3>
-                <p style="text-align: center; color: var(--color-text-light);">Best Price Guaranteed</p>
-
-                <div style="text-align: center; margin: 1.5rem 0;">
-                    <span style="font-size: 1.8rem; font-weight: 800; color: var(--color-primary);">AED 150</span>
-                    <span style="color: var(--color-text-light); font-size: 0.9rem;">/ per person</span>
-                </div>
-
-                <a href="#" class="btn btn-primary" data-whatsapp data-tour-name="PREMIUM Evening Desert Safari"
-                    style="width: 100%; text-align: center; display: block; margin-bottom: 1rem;">
-                    Book via WhatsApp
-                </a>
-
-                <a href="tel:+971564083282" class="btn btn-outline"
-                    style="width: 100%; text-align: center; display: block;">
-                    Call Now
-                </a>
-
-                <hr style="margin: 1.5rem 0; border-top: 1px solid #eee;">
-
-                <p style="font-size: 0.9rem; text-align: center;">👇 <strong>Special Group Discounts
-                        Available!</strong><br>Contact us for more details.</p>
-            </div>
-
-        </div>
+  <!-- HERO SECTION -->
+  <section class="package-hero">
+    <div class="container animate-fadeInUp">
+      <h1 style="font-size: 3rem; margin-bottom: 0.5rem; color: #FFC629;">Take My Trip Premium Evening Desert Safari
+      </h1>
+      <p style="font-size: 1.25rem; font-weight: 500;">The Ultimate Arabian Adventure</p>
     </div>
+  </section>
 
-    <!-- GALLERY SECTION -->
-    <section class="section" style="padding-top: 0;">
-        <div class="container">
-            <h2 style="text-align: center; margin-bottom: 2rem;">Tour Gallery</h2>
-            <div class="grid grid-4" style="grid-template-columns: repeat(4, 1fr);">
-                <img src="images/premium-safari-falcon.jpg" alt="Falconry Experience" class="lightbox-trigger"
-                    style="border-radius: var(--radius-md); width: 100%; aspect-ratio: 2/1; object-fit: cover;">
-                <img src="images/premium-safari-group.jpg" alt="Group Safari Fun" class="lightbox-trigger"
-                    style="border-radius: var(--radius-md); width: 100%; aspect-ratio: 2/1; object-fit: cover;">
-                <img src="images/premium-safari-sandboarding.png" alt="Sandboarding Action" class="lightbox-trigger"
-                    style="border-radius: var(--radius-md); width: 100%; aspect-ratio: 2/1; object-fit: cover;">
-                <img src="images/premium-safari-dinner.jpg" alt="BBQ Dinner Buffet" class="lightbox-trigger"
-                    style="border-radius: var(--radius-md); width: 100%; aspect-ratio: 2/1; object-fit: cover;">
-            </div>
+  <!-- CONTENT GRID -->
+  <div class="container">
+    <div class="package-details-grid">
+
+      <!-- LEFT COLUMN: DETAILS -->
+      <div class="main-content">
+        <h2>Overview</h2>
+        <p>Experience the magic of the Arabian desert with our Premium Evening Desert Safari. This 5-6 hour
+          adventure combines thrill, culture, and cuisine. Start with an adrenaline-pumping dune bashing
+          session in a 4x4 Land Cruiser, followed by a mesmerizing sunset photo stop. At our traditional
+          Bedouin camp, enjoy camel riding, henna painting, and live entertainment including Tanoura and Belly
+          dancing. The evening concludes with a lavish 5-star international BBQ buffet dinner under the
+          starlit sky.</p>
+
+        <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">Tour Highlights</h3>
+        <ul class="highlight-list">
+          <li>Red Dune Bashing (30-45 mins)</li>
+          <li>Sunset Photo Stop</li>
+          <li>Camel Riding & Sandboarding</li>
+          <li>Live Entertainment Shows</li>
+          <li>Henna Painting</li>
+          <li>Unlimited Soft Drinks</li>
+          <li>BBQ Buffet Dinner (Veg/Non-Veg)</li>
+          <li>Pick up & Drop off included</li>
+        </ul>
+
+        <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">What's Included?</h3>
+        <p>✅ 4x4 Pickup & Drop off from anywhere in Dubai/Sharjah</p>
+        <p>✅ 30-40 Minutes Dune Bashing</p>
+        <p>✅ Sand Boarding & Camel Ride</p>
+        <p>✅ Welcome Drinks (Coffee/Tea/Dates)</p>
+        <p>✅ Live Entertainment (Belly Dance, Fire Show, Tanoura)</p>
+        <p>✅ International Buffet Dinner with BBQ</p>
+
+        <h3 style="margin-top: 2rem; color: var(--color-primary-dark);">Important Information</h3>
+        <p>🕒 <strong>Pickup Time:</strong> 2:30 PM - 3:00 PM</p>
+        <p>🕒 <strong>Drop off Time:</strong> 9:00 PM - 9:30 PM</p>
+        <p>👶 Free for children under 3 years</p>
+        <p>❌ Not suitable for pregnant women</p>
+      </div>
+
+      <!-- RIGHT COLUMN: BOOKING -->
+      <div class="booking-sidebar">
+        <h3 style="text-align: center; margin-bottom: 0.5rem;">Book This Tour</h3>
+        <p style="text-align: center; color: var(--color-text-light);">Best Price Guaranteed</p>
+
+        <div style="text-align: center; margin: 1.5rem 0;">
+          <span style="font-size: 1.8rem; font-weight: 800; color: var(--color-primary);">AED 150</span>
+          <span style="color: var(--color-text-light); font-size: 0.9rem;">/ per person</span>
         </div>
-    </section>
 
-    <!-- CTA SECTION -->
-    <section class="section" style="background: var(--color-background-light); text-align: center;">
-        <div class="container">
-            <h2>Have Questions?</h2>
-            <p style="font-size: 1.125rem; margin-bottom: 2rem;">Our agents are ready to help you 24/7.</p>
-            <a href="contact.html" class="btn btn-primary btn-lift">Contact Support</a>
-        </div>
-    </section>
+        <a href="#" class="btn btn-primary" data-whatsapp data-tour-name="PREMIUM Evening Desert Safari"
+          style="width: 100%; text-align: center; display: block; margin-bottom: 1rem;">
+          Book via WhatsApp
+        </a>
 
-    <!-- FOOTER -->
-    <footer class="footer">
+        <a href="tel:+971564083282" class="btn btn-outline" style="width: 100%; text-align: center; display: block;">
+          Call Now
+        </a>
+
+        <hr style="margin: 1.5rem 0; border-top: 1px solid #eee;">
+
+        <p style="font-size: 0.9rem; text-align: center;">👇 <strong>Special Group Discounts
+            Available!</strong><br>Contact us for more details.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- GALLERY SECTION -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 2rem;">Tour Gallery</h2>
+      <div class="grid grid-4" style="grid-template-columns: repeat(4, 1fr);">
+        <img src="images/premium-safari-falcon.jpg" alt="Falconry Experience" class="lightbox-trigger"
+          style="border-radius: var(--radius-md); width: 100%; aspect-ratio: 2/1; object-fit: cover;">
+        <img src="images/premium-safari-group.jpg" alt="Group Safari Fun" class="lightbox-trigger"
+          style="border-radius: var(--radius-md); width: 100%; aspect-ratio: 2/1; object-fit: cover;">
+        <img src="images/premium-safari-sandboarding.png" alt="Sandboarding Action" class="lightbox-trigger"
+          style="border-radius: var(--radius-md); width: 100%; aspect-ratio: 2/1; object-fit: cover;">
+        <img src="images/desert-safari-camp.png" alt="BBQ Dinner Buffet" class="lightbox-trigger"
+          style="border-radius: var(--radius-md); width: 100%; aspect-ratio: 2/1; object-fit: cover;">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="section" style="background: var(--color-background-light); text-align: center;">
+    <div class="container">
+      <h2>Have Questions?</h2>
+      <p style="font-size: 1.125rem; margin-bottom: 2rem;">Our agents are ready to help you 24/7.</p>
+      <a href="contact.html" class="btn btn-primary btn-lift">Contact Support</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
     <div class="container">
       <div class="footer-top">
         <div class="footer-grid">
@@ -359,15 +359,15 @@
     </div>
   </footer>
 
-    <!-- MOBILE STICKY BAR -->
-    <div class="mobile-sticky-bar">
-        <button class="btn btn-whatsapp" data-whatsapp>
-            Chat with Expert
-        </button>
-    </div>
+  <!-- MOBILE STICKY BAR -->
+  <div class="mobile-sticky-bar">
+    <button class="btn btn-whatsapp" data-whatsapp>
+      Chat with Expert
+    </button>
+  </div>
 
-    <!-- Scripts -->
-    <script src="js/main.js"></script>
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
 </body>
 
 </html>
